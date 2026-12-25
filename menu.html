@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Обложки для меню — GOGOLEV</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #29201d;
+            color: #E8D5BF;
+            font-family: Georgia, serif;
+        }
+
+        header {
+            padding: 35px 7%;
+        }
+
+        header a {
+            color: #C9A982;
+            text-decoration: none;
+        }
+
+        .catalog-page {
+            padding: 40px 7%;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .description {
+            color: #C9A982;
+            font-size: 19px;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin-top: 50px;
+        }
+
+        @media (max-width: 700px) {
+            .products {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html#catalog">← Назад к каталогу</a>
+    </header>
+
+    <main class="catalog-page">
+        <h1>Обложки для меню</h1>
+        <p class="description">
+            Коллекция изделий GOGOLEV
+        </p>
+
+        <div class="products">
+            <!-- Здесь будут фотографии изделий -->
+        </div>
+    </main>
+
+</body>
+</html>
